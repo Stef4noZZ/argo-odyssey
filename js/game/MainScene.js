@@ -1,8 +1,8 @@
 class MainScene extends Phaser.Scene {
   constructor() {
     super('MainScene');
-    this.worldW = 2800;
-    this.worldH = 2100;
+    this.worldW = 5600;
+    this.worldH = 4200;
 
     this.revealRadius = 250;
 
@@ -398,18 +398,18 @@ class MainScene extends Phaser.Scene {
     }
 
     const clusters = [
-      { x: 780, y: 560, tints: [0x172554, 0x1e3a8a, 0x0f172a], scale: 1.7 },
-      { x: 1360, y: 860, tints: [0x3b0764, 0x1e3a8a, 0x134e4a], scale: 1.9 },
-      { x: 1840, y: 1100, tints: [0x451a03, 0x312e81, 0x0f172a], scale: 1.75 },
-      { x: 1450, y: 1420, tints: [0x115e59, 0x1e1b4b, 0x090d16], scale: 1.85 },
-      { x: 2100, y: 740, tints: [0x312e81, 0x4c1d95, 0x0f172a], scale: 1.9 }
+      { x: 1560, y: 1120, tints: [0x172554, 0x1e3a8a, 0x0f172a], scale: 1.7 },
+      { x: 2720, y: 1720, tints: [0x3b0764, 0x1e3a8a, 0x134e4a], scale: 1.9 },
+      { x: 3680, y: 2200, tints: [0x451a03, 0x312e81, 0x0f172a], scale: 1.75 },
+      { x: 2900, y: 2840, tints: [0x115e59, 0x1e1b4b, 0x090d16], scale: 1.85 },
+      { x: 4200, y: 1480, tints: [0x312e81, 0x4c1d95, 0x0f172a], scale: 1.9 }
     ];
 
     clusters.forEach((cluster) => {
       cluster.tints.forEach((tint, idx) => {
         const cloud = this.add.image(
-          cluster.x + (idx - 1) * 150,
-          cluster.y + (idx % 2 === 0 ? -55 : 65),
+          cluster.x + (idx - 1) * 300,
+          cluster.y + (idx % 2 === 0 ? -110 : 130),
           'nebula-rich'
         );
         cloud.setTint(tint);
